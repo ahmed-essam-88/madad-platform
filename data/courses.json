@@ -1,0 +1,368 @@
+[
+  {
+    "slug": "writing-short",
+    "category": "creative",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Writing that people finish",
+      "desc": "Short sentences, one idea, a clean ending.",
+      "long": "Short sentences, one idea, a clean ending."
+    },
+    "ar": {
+      "title": "كتابة الناس تكمّلها",
+      "desc": "جمل قصيرة، فكرة واحدة، ونهاية نظيفة.",
+      "long": "جمل قصيرة، فكرة واحدة، ونهاية نظيفة."
+    },
+    "lessons": [
+      {
+        "slug": "hook",
+        "minutes": 10,
+        "en": {
+          "title": "Open with a scene",
+          "body": "Start where something is happening, not with background."
+        },
+        "ar": {
+          "title": "ابدأ بمشهد",
+          "body": "ابدأ من لحظة بيحصل فيها حاجة، مش من الخلفية."
+        }
+      },
+      {
+        "slug": "cut",
+        "minutes": 11,
+        "en": {
+          "title": "Cut the warm-up",
+          "body": "Delete the first paragraph. The piece usually starts at the second."
+        },
+        "ar": {
+          "title": "اشيل التسخين",
+          "body": "امسح أول فقرة. النص عادة يبدأ من التانية."
+        }
+      },
+      {
+        "slug": "end",
+        "minutes": 9,
+        "en": {
+          "title": "End on an action",
+          "body": "Close with what the reader should do or notice next."
+        },
+        "ar": {
+          "title": "اقفل بفعل",
+          "body": "اقفل باللي القارئ يعمله أو يلاحظه بعد كده."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "drawing-basics",
+    "category": "creative",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Drawing what you see",
+      "desc": "Shape first, detail last, and one hour a day.",
+      "long": "Shape first, detail last, and one hour a day."
+    },
+    "ar": {
+      "title": "رسم اللي بتشوفه",
+      "desc": "الشكل الأول والتفاصيل الأخيرة، وساعة كل يوم.",
+      "long": "الشكل الأول والتفاصيل الأخيرة، وساعة كل يوم."
+    },
+    "lessons": [
+      {
+        "slug": "shapes",
+        "minutes": 12,
+        "en": {
+          "title": "See the shapes",
+          "body": "Squint until the object is two or three simple shapes. Draw those first."
+        },
+        "ar": {
+          "title": "شوف الأشكال",
+          "body": "ضيّق عينك لحد ما الجسم يبقى شكلين أو تلاتة. ارسمهم الأول."
+        }
+      },
+      {
+        "slug": "values",
+        "minutes": 11,
+        "en": {
+          "title": "Light before line",
+          "body": "Three values, light, mid, dark. Line comes after the shapes hold."
+        },
+        "ar": {
+          "title": "النور قبل الخط",
+          "body": "تلات درجات: فاتح ومتوسط وغامق. الخط بعد ما الأشكال تظبط."
+        }
+      },
+      {
+        "slug": "daily",
+        "minutes": 9,
+        "en": {
+          "title": "One object a day",
+          "body": "A cup, a shoe, a chair. Same object twice in a week shows progress."
+        },
+        "ar": {
+          "title": "حاجة كل يوم",
+          "body": "كوباية، جزمة، كرسي. نفس الحاجة مرتين في الأسبوع بتوري الفرق."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "photography-phone",
+    "category": "creative",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Phone photos that look planned",
+      "desc": "Light, framing, and when to move your feet.",
+      "long": "Light, framing, and when to move your feet."
+    },
+    "ar": {
+      "title": "صور موبايل شكلها متخططة",
+      "desc": "النور والتأطير وامتى تتحرك إنت.",
+      "long": "النور والتأطير وامتى تتحرك إنت."
+    },
+    "lessons": [
+      {
+        "slug": "light",
+        "minutes": 11,
+        "en": {
+          "title": "Find the light first",
+          "body": "Face the window, not the wall. Side light shows shape; overhead light flattens."
+        },
+        "ar": {
+          "title": "النور الأول",
+          "body": "خلي وشك للشباك مش للحيطة. النور الجانبي بيوري الشكل."
+        }
+      },
+      {
+        "slug": "frame",
+        "minutes": 10,
+        "en": {
+          "title": "Fill the frame",
+          "body": "Step closer than feels right. Crop the boring edge out before you shoot."
+        },
+        "ar": {
+          "title": "املأ الكادر",
+          "body": "اقرب أكتر من إحساسك. اشيل الحافة المملة قبل التصوير."
+        }
+      },
+      {
+        "slug": "series",
+        "minutes": 12,
+        "en": {
+          "title": "Shoot a set of three",
+          "body": "Three frames that tell one story beat a single perfect photo."
+        },
+        "ar": {
+          "title": "صور تلاتة",
+          "body": "تلات صور بيحكوا حاجة واحدة أحسن من صورة مثالية واحدة."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "video-editing",
+    "category": "creative",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Cutting video without a course",
+      "desc": "Trim, order, sound. The first cut is always too long.",
+      "long": "Trim, order, sound. The first cut is always too long."
+    },
+    "ar": {
+      "title": "مونتاج من غير كورس",
+      "desc": "قص وترتيب وصوت. أول مونتاج دايمًا طويل.",
+      "long": "قص وترتيب وصوت. أول مونتاج دايمًا طويل."
+    },
+    "lessons": [
+      {
+        "slug": "trim",
+        "minutes": 13,
+        "en": {
+          "title": "Cut the dead air",
+          "body": "Remove every pause before you add anything. Most videos shrink by a third."
+        },
+        "ar": {
+          "title": "اقص السكوت",
+          "body": "اشيل كل وقفة قبل ما تضيف حاجة. أغلب الفيديوهات بتقل بالتلث."
+        }
+      },
+      {
+        "slug": "sound",
+        "minutes": 11,
+        "en": {
+          "title": "Fix the sound",
+          "body": "Bad picture is forgiven; bad sound is not. Record close or use a lapel."
+        },
+        "ar": {
+          "title": "ظبط الصوت",
+          "body": "الصورة الوحش بتتغاضي، الصوت لأ."
+        }
+      },
+      {
+        "slug": "pace",
+        "minutes": 10,
+        "en": {
+          "title": "Change shot every few seconds",
+          "body": "New angle, new distance, new detail. Same shot for ten seconds loses people."
+        },
+        "ar": {
+          "title": "غيّر الكادر",
+          "body": "زاوية جديدة أو مسافة جديدة أو تفصيلة. نفس الكادر عشر ثواني بيفقد الناس."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "design-basics",
+    "category": "creative",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Layout without guessing",
+      "desc": "Spacing, alignment, and one accent colour.",
+      "long": "Spacing, alignment, and one accent colour."
+    },
+    "ar": {
+      "title": "تنسيق من غير تخمين",
+      "desc": "المسافات والمحاذاة ولون واحد مميز.",
+      "long": "المسافات والمحاذاة ولون واحد مميز."
+    },
+    "lessons": [
+      {
+        "slug": "space",
+        "minutes": 11,
+        "en": {
+          "title": "Space is the design",
+          "body": "If it feels tight, double the margin. Crowded layouts read as cheap."
+        },
+        "ar": {
+          "title": "المسافة هي التصميم",
+          "body": "لو حاسس إنه مزنوق، ضاعف الهامش."
+        }
+      },
+      {
+        "slug": "align",
+        "minutes": 10,
+        "en": {
+          "title": "Align to one edge",
+          "body": "Pick left, right or centre for the whole page. Mixing them looks accidental."
+        },
+        "ar": {
+          "title": "حاذي على حرف واحد",
+          "body": "اختار شمال أو يمين أو نص للصفحة كلها."
+        }
+      },
+      {
+        "slug": "color",
+        "minutes": 12,
+        "en": {
+          "title": "One accent, one neutral",
+          "body": "A strong accent on a quiet background. Two accents fight."
+        },
+        "ar": {
+          "title": "لون مميز واحد",
+          "body": "لون قوي على خلفية هادية. لونين بيتخانقوا."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "storytelling",
+    "category": "creative",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Telling a story out loud",
+      "desc": "Structure, detail and the pause that lands the point.",
+      "long": "Structure, detail and the pause that lands the point."
+    },
+    "ar": {
+      "title": "حكي قصة بصوتك",
+      "desc": "البناء والتفصيلة والوقفة اللي توصل النقطة.",
+      "long": "البناء والتفصيلة والوقفة اللي توصل النقطة."
+    },
+    "lessons": [
+      {
+        "slug": "arc",
+        "minutes": 12,
+        "en": {
+          "title": "Situation, turn, result",
+          "body": "Three beats. Without the turn there is no story, only a report."
+        },
+        "ar": {
+          "title": "الموقف والتحول والنتيجة",
+          "body": "تلات نقط. من غير التحول مفيش قصة، فيه تقرير."
+        }
+      },
+      {
+        "slug": "detail",
+        "minutes": 11,
+        "en": {
+          "title": "One concrete detail",
+          "body": "The blue plastic chair says more than the small room."
+        },
+        "ar": {
+          "title": "تفصيلة واحدة ملموسة",
+          "body": "الكرسي البلاستيك الأزرق بيقول أكتر من الأوضة الصغيرة."
+        }
+      },
+      {
+        "slug": "pause",
+        "minutes": 9,
+        "en": {
+          "title": "Pause before the point",
+          "body": "Stop for a beat, then say it. The silence is the emphasis."
+        },
+        "ar": {
+          "title": "استنى قبل النقطة",
+          "body": "قف لحظة وبعدين قولها. السكوت هو التأكيد."
+        }
+      }
+    ]
+  }
+]
